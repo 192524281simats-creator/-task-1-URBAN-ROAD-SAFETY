@@ -1,0 +1,6 @@
+{
+  "name": "UrbanInspect AI",
+  "description": "Intelligent multi-level visual analysis system for urban infrastructure inspection and potential damage identification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
